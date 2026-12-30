@@ -1,0 +1,3 @@
+" The functions getline and copy are declared at the beginning of the program, which we
+assume is contained in one file. "
+На страницe 30.
